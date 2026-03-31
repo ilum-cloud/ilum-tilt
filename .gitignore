@@ -1,0 +1,10 @@
+# Environment secrets
+.env
+
+# Tilt cache
+.helm/
+.tilt-dev/
+
+# OS files
+.DS_Store
+Thumbs.db

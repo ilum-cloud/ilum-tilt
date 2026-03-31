@@ -1,0 +1,12 @@
+# Local development overrides for ilum AIO chart.
+# Used by Tiltfile — do not use in production.
+#
+# The AIO chart defaults are already suitable for local dev (single replicas,
+# dev credentials). This file only overrides values that need to differ for
+# a Tilt-managed local environment.
+
+# Single-node replica set: ilum-core requires change streams and transactions,
+# which are only available on replica sets (not standalone MongoDB).
+# A single-member replica set provides these features with minimal resources.
+mongodb:
+  replicaCount: 1
